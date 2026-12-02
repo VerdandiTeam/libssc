@@ -16,6 +16,8 @@ BuildRequires: pkgconfig(gio-unix-2.0)
 BuildRequires: pkgconfig(qmi-glib) >= 1.33.4
 BuildRequires: pkgconfig(libprotobuf-c)
 BuildRequires: protobuf-c-devel
+# chum's protobuf-c-devel does not pull in the library its .so symlink points to
+BuildRequires: protobuf-c
 BuildRequires: protobuf-compiler
 
 %description
