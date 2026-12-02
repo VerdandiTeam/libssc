@@ -38,7 +38,7 @@ Requires:   %{name} = %{version}-%{release}
 ssccli reads one SSC sensor and prints its samples, for testing the sensor stack.
 
 %prep
-%autosetup -n %{name}-%{version}/upstream
+%setup -q -n %{name}-%{version}/upstream
 
 %build
 %meson
